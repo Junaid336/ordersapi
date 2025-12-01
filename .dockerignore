@@ -1,0 +1,17 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+*.md
+!README.md
+
+.git
+.gitignore
+.idea
+*.iml
+.vscode
+.DS_Store
+
+*.log

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <changeSet id="999-insert-test-data" author="system" context="dev">
+        <comment>Insert test data for development and testing (only runs in dev context)</comment>
+        
+        <!-- Insert 20 test orders for tenant-123 -->
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '1 hour'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '1 hour'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="1500"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '2 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '2 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="2500"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '3 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '3 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '4 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '4 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="3200"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '5 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '5 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="4100"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '6 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '6 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '7 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '7 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="5500"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '8 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '8 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="6700"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '9 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '9 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '10 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '10 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="7800"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '11 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '11 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="8900"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '12 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '12 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '13 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '13 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="9100"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '14 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '14 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="10200"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '15 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '15 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '16 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '16 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="11300"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '17 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '17 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CLOSED"/>
+            <column name="version" valueNumeric="3"/>
+            <column name="total_cents" valueNumeric="12400"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '18 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '18 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="DRAFT"/>
+            <column name="version" valueNumeric="1"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '19 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '19 hours'"/>
+        </insert>
+
+        <insert tableName="orders">
+            <column name="id" valueComputed="gen_random_uuid()"/>
+            <column name="tenant_id" value="tenant-123"/>
+            <column name="status" value="CONFIRMED"/>
+            <column name="version" valueNumeric="2"/>
+            <column name="total_cents" valueNumeric="13500"/>
+            <column name="created_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '20 hours'"/>
+            <column name="updated_at" valueComputed="CURRENT_TIMESTAMP - INTERVAL '20 hours'"/>
+        </insert>
+
+    </changeSet>
+
+</databaseChangeLog>
